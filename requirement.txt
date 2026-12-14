@@ -1,0 +1,7 @@
+SpeechRecognition
+PyAudio
+pyttsx3
+opencv-python
+faster-whisper
+google-genai
+python-dotenv
